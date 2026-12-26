@@ -1,4 +1,4 @@
-# Orel Pitbikes
+![Orel Pitbikes](docs/cover.svg)
 
 **Minecraft Java 1.21.1 · Fabric Loader 0.20.1 + Fabric API 0.116.19 для 1.21.1 · v1.0.0**
 
