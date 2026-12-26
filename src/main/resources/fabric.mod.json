@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "orel_pit",
+  "version": "1.0.0",
+  "name": "Orel Pitbikes",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.pit.Pit"
+    ],
+    "client": [
+      "ru.pit.PitClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "item.orel_pit.stunt": "Stunt",
+  "item.orel_pit.sport": "Sport",
+  "item.orel_pit.fuel": "Fuel can",
+  "item.orel_pit.repair": "Repair kit",
+  "entity.orel_pit.bike": "Pit bike",
+  "category.orel_pit": "Orel Pitbikes",
+  "key.orel_pit.hop": "Hop",
+  "key.orel_pit.rear": "Rear brake"
+}

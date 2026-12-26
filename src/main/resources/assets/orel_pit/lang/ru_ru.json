@@ -1,0 +1,10 @@
+{
+  "item.orel_pit.stunt": "Стант",
+  "item.orel_pit.sport": "Спорт",
+  "item.orel_pit.fuel": "Канистра",
+  "item.orel_pit.repair": "Ремкомплект",
+  "entity.orel_pit.bike": "Питбайк",
+  "category.orel_pit": "Orel Pitbikes",
+  "key.orel_pit.hop": "Прыжок",
+  "key.orel_pit.rear": "Задний тормоз"
+}

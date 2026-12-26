@@ -1,0 +1,10 @@
+{
+  "motor": {
+    "sounds": [
+      {
+        "name": "orel_pit:motor",
+        "attenuation_distance": 36
+      }
+    ]
+  }
+}
